@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Diriyah Heritage Village | Visit Us</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="logo-title">
+        <div class="logo-circle">DHV</div>
+        <div class="org-name">Diriyah Heritage Village</div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="visit.html">Visit Us</a>
+    </nav>
+</header>
+
+<main>
+    <h1 class="page-title">Visit Us</h1>
+
+    <section class="visit-section">
+        <h2>Location in Riyadh</h2>
+        <p>
+            Diriyah is located northwest of central Riyadh, near Wadi Hanifah.
+            It is easily reached by car and is included in many city tour routes.
+        </p>
+
+        <div class="img-wrapper">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQet2GaAVu9Wyq5CYYIjjEzvNVkmpa5L64VxQ&s"
+                alt="View of Diriyah Heritage Village"
+            />
+        </div>
+
+        <div class="map-wrapper">
+            <iframe
+                src="https://www.google.com/maps?q=Diriyah,Riyadh&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <section class="visit-section">
+        <h2>Contact &amp; Booking Form</h2>
+        <p>
+            Use this form to ask about school trips, family visits, or guided heritage tours.
+        </p>
+        <form id="contactForm">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" required>
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="phone">Mobile number</label>
+            <input id="phone" name="phone" type="tel" required>
+
+            <label for="group">Group type</label>
+            <select id="group" name="group">
+                <option>Family visit</option>
+                <option>School group</option>
+                <option>Tourist group</option>
+                <option>Other</option>
+            </select>
+
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Send request</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>For direct enquiries, email
+        <a href="mailto:info@diriyahheritage.sa">info@diriyahheritage.sa</a>
+    </p>
+</footer>
+</body>
+</html>
